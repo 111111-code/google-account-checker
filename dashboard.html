@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Google 账号自检</title><link rel="stylesheet" href="style.css"></head><body>
 <main>
-<header><p class="eyebrow">LOCAL ACCOUNT CHECK / V1.2</p><h1>Google 账号自检</h1><p>在当前浏览器读取官方页面。只读，不修改设置，不上传检测结果。</p></header>
-<section class="notice"><strong id="account">目标账号</strong><p>请先核对 Gmail 和每个 Google 页面右上角的头像。多账号同时登录可能串号；建议使用只登录目标账号的 Chrome 浏览器配置文件。遇到重新认证，请在官方页面手动操作。Gemini 检测会打开一个专用标签页，自动读取状态请求后返回此面板。</p><button id="start">开始自动检测</button><span id="progress" role="status" aria-live="polite">尚未开始</span></section>
+<header><p class="eyebrow">LOCAL ACCOUNT CHECK / V1.0.0</p><h1>Google 账号自检</h1><p>在当前浏览器读取官方页面。只读，不修改设置，不上传检测结果。</p></header>
+<section class="notice"><strong id="account">目标账号</strong><p>请先核对 Gmail 和每个 Google 页面右上角的头像。多账号同时登录可能串号；建议使用只登录目标账号的 Chrome 浏览器配置文件。遇到重新认证，请在官方页面手动操作。Gemini 检测会打开一个专用标签页，在最多 60 秒内自动读取状态请求后返回此面板。请勿在检测期间切换 Google 账号。</p><button id="start">开始自动检测</button><span id="progress" role="status" aria-live="polite">尚未开始</span></section>
 <section id="results" aria-label="检测结果"></section>
 <section class="note"><h2>注册时间说明</h2><p>在 <a id="takeoutLink" target="_blank" rel="noopener noreferrer">Google Takeout</a> 中仅勾选 Google Account，手动请求导出；解压后找到 Google Account 文件夹下的 Subscribe.info.html（文件名可能带邮箱）。选择该文件后只在本机提取 Created on，不上传文件，不扫描邮件。</p><p>注册日期来源于用户自行提供的导出文件，工具不能确认它一定属于当前账号。</p></section>
 <footer>结果依据官方页面可见信息、Gemini 本次响应及本地 Takeout 文件；Gemini 内部状态码仅作非官方诊断参考。页面布局变化时可能无法识别。年龄、地区、支付资料只应按真实信息修改。</footer>

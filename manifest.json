@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Google Account Check - Local",
-  "version": "1.2.0",
+  "version": "1.0.0",
   "description": "Local read-only account check with automatic Gemini status diagnostics.",
   "permissions": [
     "activeTab",
@@ -25,14 +25,22 @@
       "matches": [
         "https://gemini.google.com/*"
       ],
-      "include_globs": [
-        "https://gemini.google.com/*gac_diag=*"
-      ],
       "js": [
         "gemini-observer.js"
       ],
       "run_at": "document_start",
       "world": "MAIN",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "gemini-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED",
       "all_frames": false
     }
   ]
