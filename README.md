@@ -1,6 +1,6 @@
-# Google Account Checker · 谷歌账号自检 V1.0.0（针对一些账号无法访问gemini可以试一下将下面所有内容均改为建议内容如何静置几天看看）
+# Google Account Checker · 谷歌账号自检 V1.0.0
 
-首个公开测试版本（Chrome / Edge 本地扩展）。非 Google 官方产品。用于检查本人账号和诊断 Gemini 访问状态，不可用于绕过访问限制。
+一款适用于 Chrome / Edge 的 Google 账号自检工具，支持账号关联地区、安全设置、年龄认证及 Gemini 访问状态诊断，帮助用户定位 Gemini 无法正常访问的原因。（针对一些账号无法访问gemini可以试一下将下面所有内容均改为建议内容如何静置几天看看）
 
 ## 实际运行效果（V1.0.0）
 
